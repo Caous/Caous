@@ -18,13 +18,39 @@ Por fora, entrego produto de ponta a ponta para pequenas empresas e, ultimamente
 
 | Onde | O quê |
 |---|---|
+| [InnovaSfera](https://www.innovasfera.com.br) (fundador, desde 2024) | Sistemas sob medida, automação e sites para pequenas e médias empresas. Do levantamento à produção |
 | Banco digital (atual) | Engenheiro de Software Sênior, renda fixa. Java e Kotlin |
 | XP Inc. | Engenheiro de Software Sênior no time fiscal e regulatório. Processamento do Imposto de Renda de todas as marcas do grupo; Kafka, RabbitMQ, Azure; agentes de IA para produtividade de engenharia |
 | Banco Bmg | Desenvolvedor e referência técnica no Desenrola Brasil e na modernização da plataforma de crédito consignado |
 | Itaú · Rede (via consultoria) | Sistemas bancários: processamento de cheques e cartões, adquirência |
 | Action Cargo | Digitalização de uma operação logística que rodava em papel e planilha: intranet, extranet, faturamento |
 
-## Projetos
+## InnovaSfera: produtos e clientes
+
+**Produtos próprios**
+
+| Produto | O que faz |
+|---|---|
+| Traning Now | Gestão para academias e personal trainers: treinos, agenda, evolução do aluno |
+| Oficina na Nuvem | ERP de oficina mecânica: ordem de serviço, peças, contratos, faturamento (web, backoffice e app Flutter) |
+| Hortifruti | Gestão de hortifrúti: estoque, fornecedores, financeiro, integração com balança digital |
+| Painel Dashboard | Posts, campanhas e métricas em um lugar só, com integração Meta |
+| Automações de WhatsApp | Fluxos de atendimento e qualificação integrados a CRM e ERP |
+| Template ERP/CRM | Frontend, backend e arquitetura em camadas que encurtam o prazo de sistema sob medida |
+
+**Clientes**
+
+| Cliente | Entrega |
+|---|---|
+| Instituto Barros | Site e sistema interno completo para rede de clínicas de fisioterapia: agenda, materiais, equipe, filiais, financeiro, integração com WhatsApp |
+| Citrosuco | UI/UX de um sistema internacional de precificação usado pelas sedes da empresa |
+| Menina Mulher | Site e identidade visual |
+| TT Productions | Site institucional |
+| EA4 Mobilidade | Site institucional com foco em SEO (Next.js, TypeScript) |
+| Box299 | Site para estética automotiva, design e SEO |
+| Bessa Transportes, Riqueza Planejada, WP Builders, Tecnousp, 4N Solutions | Sites, landing pages e rebranding |
+
+## Repositórios
 
 | Projeto | O que é | Stack |
 |---|---|---|
@@ -34,6 +60,14 @@ Por fora, entrego produto de ponta a ponta para pequenas empresas e, ultimamente
 | [Oficina na Nuvem](https://github.com/Caous/oficina-na-nuvem-app) | Gestão de oficina mecânica: ordem de serviço, peças, faturamento | Flutter, Java |
 | Automação de WhatsApp | Fluxos de atendimento orientados a eventos | n8n, Evolution API, Redis, PostgreSQL |
 | [PoCs de mensageria](https://github.com/Caous/Poc_RabbitMq) | RabbitMQ e Redis explicados com código que roda | .NET |
+
+## Padrões que uso em produção
+
+**Transação distribuída e resiliência** Saga (orquestrada e coreografada), Transactional Outbox, Idempotent Consumer, Retry com backoff, Dead Letter Queue, Circuit Breaker, fallback entre fornecedores por feature flag  
+**Arquitetura** DDD, Clean Architecture, Hexagonal (portas e adaptadores), CQRS, microsserviços orientados a eventos, Cache-Aside  
+**Padrões de projeto** Strategy, Factory, Mediator, Command, Chain of Responsibility, Repository
+
+Exemplos com código neste perfil: [Strategy](https://github.com/Caous/DesignPatternsStrategy), [Mediator](https://github.com/Caous/MediatoR), [Command](https://github.com/Caous/DesignPatternCommand), [RabbitMQ](https://github.com/Caous/Poc_RabbitMq), [Redis](https://github.com/Caous/PocRedis).
 
 ## Stack
 
