@@ -21,7 +21,7 @@ On the side I ship end-to-end products for small businesses, and lately a lot of
 | Digital bank (current) | Senior Software Engineer, fixed income. Java and Kotlin |
 | XP Inc. | Senior Software Engineer on the tax and regulatory team. Income-tax processing for all brands of the group; Kafka, RabbitMQ, Azure; AI agents for engineering productivity |
 | Banco Bmg | Developer and technical lead on Desenrola Brasil (federal debt renegotiation program) and on the payroll-loan platform modernization |
-| NAVA · Indra | Core banking systems for a large Brazilian bank: check and card processing |
+| Itaú · Rede (via consulting) | Core banking systems: check and card processing, card acquiring |
 | Action Cargo | Digitized a paper-and-spreadsheet logistics operation: intranet, extranet, billing |
 
 ## Selected projects

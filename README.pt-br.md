@@ -21,7 +21,7 @@ Por fora, entrego produto de ponta a ponta para pequenas empresas e, ultimamente
 | Banco digital (atual) | Engenheiro de Software Sênior, renda fixa. Java e Kotlin |
 | XP Inc. | Engenheiro de Software Sênior no time fiscal e regulatório. Processamento do Imposto de Renda de todas as marcas do grupo; Kafka, RabbitMQ, Azure; agentes de IA para produtividade de engenharia |
 | Banco Bmg | Desenvolvedor e referência técnica no Desenrola Brasil e na modernização da plataforma de crédito consignado |
-| NAVA · Indra | Sistemas bancários de um grande banco: processamento de cheques e cartões |
+| Itaú · Rede (via consultoria) | Sistemas bancários: processamento de cheques e cartões, adquirência |
 | Action Cargo | Digitalização de uma operação logística que rodava em papel e planilha: intranet, extranet, faturamento |
 
 ## Projetos
